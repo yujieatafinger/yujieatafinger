@@ -9,7 +9,7 @@
 
 <p align="center"> $\color{#ffdee2}{\text{i have audhd so i may be blunt or seem rude}}$
 
-<p align="center"> $\color{#ffdee2}{\text{im a yuji kinnie!! not fickin o_O}}$
+<p align="center"> $\color{#ffdee2}{\text{im a yuji kinnie!! not fickin o\_O}}$
  
 <p align="center"> $\color{#ffdee2}{\text{i only speak unless spoken to 99\% of the time (・・;)}}$
 
