@@ -4,12 +4,12 @@
 <p align="center"> <img width="540" height="12" alt="image" src="https://github.com/user-attachments/assets/e0ac9b97-a924-449d-b42b-c7ce4a8f547a" />
 
 <p align="center"> $\color{#ffdee2}{\text{15 years old ⸜( *ˊᵕˋ* )⸝}}$ 
+
+<p align="center"> $\color{#ffdee2}{\text{im a yuji kinnie!! not fickin o\_O}}$
  
 <p align="center"> $\color{#ffdee2}{\text{introverted sumthinsumthin... idk 6w5}}$
 
 <p align="center"> $\color{#ffdee2}{\text{i have audhd so i may be blunt or seem rude}}$
-
-<p align="center"> $\color{#ffdee2}{\text{im a yuji kinnie!! not fickin o\_O}}$
  
 <p align="center"> $\color{#ffdee2}{\text{i only speak unless spoken to 99\% of the time (・・;)}}$
 
