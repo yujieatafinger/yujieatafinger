@@ -7,8 +7,7 @@
 
 <p align="center"> $\color{#ffdee2}{\text{15yo ⸜( *ˊᵕˋ* )⸝}}$ 
  
-<p align="center"> $\color{#ffdee2}{\text{im a yuji kinnie (´ ∀ ` *)
-}}$
+<p align="center"> $\color{#ffdee2}{\text{im a yuji kinnie!! not fickin}}$
 <p align="center"> $\color{#ffdee2}{\text{introverted sumthinsumthin... idk 6w5}}$
 
 <p align="center"> $\color{#ffdee2}{\text{i have audhd so i may be blunt or seem rude}}$ 
