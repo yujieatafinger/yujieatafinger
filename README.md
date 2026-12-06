@@ -3,8 +3,6 @@
 
 <p align="center"> <img width="540" height="12" alt="image" src="https://github.com/user-attachments/assets/e0ac9b97-a924-449d-b42b-c7ce4a8f547a" />
 
-<p align="center"> $\color{#ffdee2}{\text{hi (｡•ᴗ•｡)}}$ 
-
 <p align="center"> $\color{#ffdee2}{\text{15 years old ⸜( *ˊᵕˋ* )⸝}}$ 
  
 <p align="center"> $\color{#ffdee2}{\text{introverted sumthinsumthin... idk 6w5}}$
