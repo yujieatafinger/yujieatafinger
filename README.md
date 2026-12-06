@@ -13,4 +13,4 @@
 
 <p align="center"> $\color{#ffdee2}{\text{ummmm i have audhd}}$ 
  
-<p align="center"> $\color{#ffdee2}{\text{i dont speak unless spoken to 99\% of the time (・・;)}}$
+<p align="center"> $\color{#ffdee2}{\text{i only speak unless spoken to 99\% of the time (・・;)}}$
