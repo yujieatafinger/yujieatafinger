@@ -5,13 +5,13 @@
 
 <p align="center"> $\color{#ffdee2}{\text{hi (｡•ᴗ•｡)}}$ 
 
-<p align="center"> $\color{#ffdee2}{\text{15yo ⸜( *ˊᵕˋ* )⸝}}$ 
+<p align="center"> $\color{#ffdee2}{\text{15 years old ⸜( *ˊᵕˋ* )⸝}}$ 
  
 <p align="center"> $\color{#ffdee2}{\text{introverted sumthinsumthin... idk 6w5}}$
+
+<p align="center"> $\color{#ffdee2}{\text{i have audhd so i may be blunt or seem rude}}$
  
 <p align="center"> $\color{#ffdee2}{\text{im a yuji kinnie!! not fickin (nothing against fickins!)}}$
-
-<p align="center"> $\color{#ffdee2}{\text{i have audhd so i may be blunt or seem rude}}$ 
  
 <p align="center"> $\color{#ffdee2}{\text{i only speak unless spoken to 99\% of the time (・・;)}}$
 
