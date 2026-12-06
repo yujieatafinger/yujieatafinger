@@ -11,6 +11,8 @@
  
 <p align="center"> $\color{#ffdee2}{\text{15yo ⸜( *ˊᵕˋ* )⸝}}$ 
 
-<p align="center"> $\color{#ffdee2}{\text{ummmm i have audhd}}$ 
+<p align="center"> $\color{#ffdee2}{\text{i have audhd so i may be blunt or seem rude}}$ 
  
 <p align="center"> $\color{#ffdee2}{\text{i only speak unless spoken to 99\% of the time (・・;)}}$
+
+<p align="center"> $\color{#ffdee2}{\text{i may be hesitant to have a convo cus im kinda awkward}}$
